@@ -60,8 +60,8 @@ Note: If you need any hints, try scrolling down. 👇
 
 
 Hint 1. Remember this is how you create and call functions in JavaScript:
-![](https://img-b.udemycdn.com/redactor/raw/2018-11-21_10-49-16-dbc2029ddafc91ff42f957991183f40f.png)
-![](https://img-b.udemycdn.com/redactor/raw/2018-11-21_10-49-16-dbc2029ddafc91ff42f957991183f40f.png)
+![](https://img-b.udemycdn.com/redactor/raw/2018-11-21_10-49-16-dbc2029ddafc91ff42f957991183f40f.png =250x)
+![](https://img-b.udemycdn.com/redactor/raw/2018-11-21_10-49-16-dbc2029ddafc91ff42f957991183f40f.png =250x)
 
 
 Hint 2A. Remember this is how you generate random numbers between 0 and 0.9999...
