@@ -1,12 +1,12 @@
 Our game logic will be created inside an external Javascript file.
 
-1. Create a new file called game.js
+1. Create a new file called **game.js**
 
-2. Link to this new external JS file from your index.html
+2. Link to this new external JS file from your** index.html**
 
-3. Add an alert to game.js and test that the alert gets triggered when you load up index.html in Chrome.
+3. Add an **alert **to game.js and test that the alert gets triggered when you load up index.html in Chrome.
 
-
+![](https://img-b.udemycdn.com/redactor/raw/2018-11-21_10-11-16-0716e70473b5571cf5da842f76fabaab.png)
 Once, you've confirmed that game.js is correctly linked, you can delete or comment out the alert.
 
 
